@@ -1,111 +1,65 @@
 <div align="center">
 
-<img src="./assets/banner.svg" width="800" alt="Welcome to Dopamine's Home Page" />
+<img src="./assets/banner.svg" width="800" alt="Boarding pass: Dopamine — Ostrava, Vilnius, Santiago, next stop the Netherlands" />
+
+<br/><br/>
 
 <a href="https://github.com/NhkI0">
-  <img src="https://readme-typing-svg.demolab.com?font=Courier+Prime&weight=700&size=18&pause=1200&color=000080&background=C0C0C0&center=true&vCenter=true&width=560&height=34&lines=Erasmus+in+Chile;Machine+Learning+%C2%B7+Data+Sciences;Looking+for+an+AI+%2F+Data+Science+internship+in+the+Netherlands" alt="Typing animation" />
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=18&duration=3000&pause=1000&color=F2C14E&background=00000000&center=true&vCenter=true&width=560&height=34&lines=French+student;Applied+AI+%C2%B7+Data+Science;Looking+for+an+AI+%2F+Data+Science+internship+in+the+Netherlands" /><source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=18&duration=3000&pause=1000&color=13205A&background=00000000&center=true&vCenter=true&width=560&height=34&lines=French+student;Applied+AI+%C2%B7+Data+Science;Looking+for+an+AI+%2F+Data+Science+internship+in+the+Netherlands" /><img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=18&duration=3000&pause=1000&color=13205A&background=00000000&center=true&vCenter=true&width=560&height=34&lines=French+student;Applied+AI+%C2%B7+Data+Science;Looking+for+an+AI+%2F+Data+Science+internship+in+the+Netherlands" alt="Typing animation" /></picture>
 </a>
 
 <br/><br/>
 
-[![Website](https://img.shields.io/badge/nguengant.fr-c0c0c0?style=flat-square&logo=firefoxbrowser&logoColor=000080)](https://nguengant.fr)
-[![GitHub](https://img.shields.io/badge/NhkI0-c0c0c0?style=flat-square&logo=github&logoColor=000080)](https://github.com/NhkI0)
+[![Website](https://img.shields.io/badge/nguengant.fr-13205a?style=flat-square&logo=firefoxbrowser&logoColor=f2c14e)](https://nguengant.fr)
+[![GitHub](https://img.shields.io/badge/NhkI0-13205a?style=flat-square&logo=github&logoColor=f2c14e)](https://github.com/NhkI0)
 
 <br/>
 
-<img src="./assets/bar-dos.svg" width="800" alt="MS-DOS Prompt" />
-
-</div>
-
-```console
-C:\DOPAMINE> whoami
-engineering student at ESAIP, on my third Erasmus (VŠB Ostrava -> Vilnius Tech -> Universidad Bernardo O'Higgins)
-
-C:\DOPAMINE> type interests.txt
-machine learning, data sciences, software development, self-hosting
-
-C:\DOPAMINE> ver
-running my own Ubuntu VPS at nguengant.fr
-
-C:\DOPAMINE> _
-```
-
-<div align="center">
-
-<br/>
-
-<img src="./assets/bar-stack.svg" width="800" alt="Control Panel - Stack" />
+<img src="./assets/h-stack.svg" width="800" alt="Cargo — Stack" />
 
 <br/><br/>
 
-**AI & Data**
+<sub><b>LANGUAGES</b></sub><br/>
+<img src="./assets/stack-languages.svg" alt="Python, Java, C, C++, C#, TypeScript, MATLAB" />
 
-![PyTorch](https://img.shields.io/badge/PyTorch-c0c0c0?style=for-the-badge&logo=pytorch&logoColor=000080) ![TensorFlow](https://img.shields.io/badge/TensorFlow-c0c0c0?style=for-the-badge&logo=tensorflow&logoColor=000080) ![scikit-learn](https://img.shields.io/badge/scikit--learn-c0c0c0?style=for-the-badge&logo=scikitlearn&logoColor=000080) ![MLflow](https://img.shields.io/badge/MLflow-c0c0c0?style=for-the-badge&logo=mlflow&logoColor=000080) ![Hugging Face](https://img.shields.io/badge/Hugging_Face-c0c0c0?style=for-the-badge&logo=huggingface&logoColor=000080) ![OpenCV](https://img.shields.io/badge/OpenCV-c0c0c0?style=for-the-badge&logo=opencv&logoColor=000080) ![Pandas](https://img.shields.io/badge/Pandas-c0c0c0?style=for-the-badge&logo=pandas&logoColor=000080) ![NumPy](https://img.shields.io/badge/NumPy-c0c0c0?style=for-the-badge&logo=numpy&logoColor=000080) ![Jupyter](https://img.shields.io/badge/Jupyter-c0c0c0?style=for-the-badge&logo=jupyter&logoColor=000080)
+<br/>
 
-**Dev & Tools**
+<sub><b>FRAMEWORKS &amp; LIBRARIES</b></sub><br/>
+<img src="./assets/stack-frameworks.svg" alt="PyTorch, TensorFlow, scikit-learn, Hugging Face, OpenCV, Pandas, NumPy, Spring, Node.js" />
 
-<img src="https://skillicons.dev/icons?i=py,java,cs,ts,nodejs,matlab,spring,arduino,ubuntu,figma,githubactions&perline=11&theme=light" alt="Dev stack" />
+<br/>
+
+<sub><b>APPS &amp; TOOLS</b></sub><br/>
+<img src="./assets/stack-apps.svg" alt="Jupyter, MLflow, JetBrains, Office, Ubuntu, GitHub Actions, Arduino" />
+
 
 <br/><br/>
 
-<img src="./assets/bar-projects.svg" width="800" alt="My Documents - Projects" />
+<img src="./assets/h-projects.svg" width="800" alt="Departures — Projects" />
 
-</div>
+<br/><br/>
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/NhkI0/archipelago-web-dashboard"><img src="./assets/p-archipelago.svg" width="100%" alt="archipelago-web-dashboard.exe" /></a><br/>
-      Self-hosted player dashboard and hint manager for Archipelago multiworld games, with live tracking and a death leaderboard.<br/><br/>
-      <img src="https://img.shields.io/badge/Python-c0c0c0?style=flat-square&logo=python&logoColor=000080" alt="Python" />
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/NhkI0/discord-livechat"><img src="./assets/p-livechat.svg" width="100%" alt="discord-livechat.exe" /></a><br/>
-      Click-through desktop overlay that shows Discord media on screen, built on WebSockets.<br/><br/>
-      <img src="https://img.shields.io/badge/TypeScript-c0c0c0?style=flat-square&logo=typescript&logoColor=000080" alt="TypeScript" /> <img src="https://img.shields.io/badge/Node.js-c0c0c0?style=flat-square&logo=nodedotjs&logoColor=000080" alt="Node.js" />
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/NhkI0/SpotifyDock"><img src="./assets/p-spotifydock.svg" width="100%" alt="SpotifyDock.exe" /></a><br/>
-      Spotify mini-player that docks to the Windows taskbar.<br/><br/>
-      <img src="https://img.shields.io/badge/C%23-c0c0c0?style=flat-square&logo=dotnet&logoColor=000080" alt="C#" /> <img src="https://img.shields.io/badge/.NET_8-c0c0c0?style=flat-square&logo=dotnet&logoColor=000080" alt=".NET 8" />
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/NhkI0/lol-guess-splash"><img src="./assets/p-lolsplash.svg" width="100%" alt="lol-guess-splash.exe" /></a><br/>
-      Guessing game based on League of Legends skin splash art, inspired by loldle.<br/><br/>
-      <img src="https://img.shields.io/badge/TypeScript-c0c0c0?style=flat-square&logo=typescript&logoColor=000080" alt="TypeScript" />
-    </td>
-  </tr>
-</table>
-
-<div align="center">
-
+<a href="https://github.com/NhkI0/archipelago-web-dashboard"><img src="./assets/p-archipelago.svg" width="49%" alt="archipelago-web-dashboard: Self-hosted player dashboard and hint manager for Archipelago multiworld games, with live tracking and a death leaderboard." /></a>
+<a href="https://github.com/NhkI0/simulateur-multi-procede"><img src="./assets/p-watersim.svg" width="49%" alt="simulateur-multi-procede: Modular wastewater-treatment simulator: models COD, nitrogen and phosphorus removal, energy use and full treatment chains." /></a>
 <br/>
+<a href="https://github.com/NhkI0/discord-livechat"><img src="./assets/p-livechat.svg" width="49%" alt="discord-livechat: Click-through desktop overlay that shows Discord media on screen, built on WebSockets." /></a>
+<a href="https://github.com/NhkI0/SpotifyDock"><img src="./assets/p-spotifydock.svg" width="49%" alt="SpotifyDock: Spotify mini-player that docks to the Windows taskbar." /></a>
 
-<img src="./assets/bar-stats.svg" width="800" alt="System Properties - Stats" />
+<br/><br/>
 
-</div>
+<a href="https://ap-dashboard.online/"><img src="./assets/live-archipelago.svg" width="395" alt="Archipelago Web Dashboard — live at ap-dashboard.online" /></a>
 
-<details>
-<summary><b>Open System Properties</b></summary>
-<br/>
+<br/><br/>
 
-<div align="center">
+<img src="./assets/h-stats.svg" width="800" alt="Flight log — Stats" />
 
-<img width="49%" src="./profile-summary-card-output/tokyonight/3-stats.svg" alt="GitHub stats" />
-<img width="49%" src="./profile-summary-card-output/tokyonight/2-most-commit-language.svg" alt="Most used languages" />
-<img width="49%" src="./profile-summary-card-output/tokyonight/1-repos-per-language.svg" alt="Repos per language" />
-<img width="49%" src="./profile-summary-card-output/tokyonight/4-productive-time.svg" alt="Productive time" />
+<br/><br/>
 
-</div>
+<img width="49%" src="./assets/stats/stats.svg" alt="GitHub stats" />
+<img width="49%" src="./assets/stats/languages.svg" alt="Top languages by code" />
 
-</details>
+<br/><br/>
 
-<br/>
-
-<div align="center">
-
-<img src="./assets/taskbar.svg" width="800" alt="Start - Dopamine.exe" />
+<img src="./assets/footer.svg" width="800" alt="Thank you for flying with NhkI0" />
 
 </div>
