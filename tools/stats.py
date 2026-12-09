@@ -88,8 +88,11 @@ def fetch(user=USER):
 # =====================================================================================
 # Drawing
 # =====================================================================================
-def svg(w, h, label, body):
-    return (f'<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}" '
+PAD = 5  # transparent side margin, same as tools/readme.py, so the cards line up with the rest
+
+
+def svg(w, h, label, body, pad=PAD):
+    return (f'<svg xmlns="http://www.w3.org/2000/svg" width="{w + 2*pad}" height="{h}" viewBox="{-pad} 0 {w + 2*pad} {h}" '
             f'role="img" aria-label="{e(label)}"><title>{e(label)}</title>{body}</svg>\n')
 
 
@@ -155,8 +158,9 @@ def languages_card(d):
 
 
 def readme_block():
-    return ('<img width="49%" src="./assets/stats/stats.svg" alt="GitHub stats" />\n'
-            '<img width="49%" src="./assets/stats/languages.svg" alt="Top languages by code" />')
+    # one line, no whitespace between the pair: the gap comes from the SVGs' own side margins
+    return ('<img width="50%" src="./assets/stats/stats.svg" alt="GitHub stats" />'
+            '<img width="50%" src="./assets/stats/languages.svg" alt="Top languages by code" />')
 
 
 if __name__ == "__main__":

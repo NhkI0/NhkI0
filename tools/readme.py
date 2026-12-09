@@ -46,8 +46,14 @@ def wrap(text, width):
     return lines
 
 
-def svg(w, h, label, body, extra_defs=""):
-    return (f'<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}" '
+# Every card and bar gets PAD units of transparent margin left and right. Full-width images (800 wide)
+# and half-width cards (395 wide) then share one scale: 810 = 2 x 405. Shown at 100% / 50% with no
+# whitespace between a pair, all edges line up at any width, with a 2*PAD gap between paired cards.
+PAD = 5
+
+
+def svg(w, h, label, body, extra_defs="", pad=PAD):
+    return (f'<svg xmlns="http://www.w3.org/2000/svg" width="{w + 2*pad}" height="{h}" viewBox="{-pad} 0 {w + 2*pad} {h}" '
             f'role="img" aria-label="{e(label)}"><title>{e(label)}</title>'
             f'<defs>{extra_defs}</defs>{body}</svg>\n')
 
@@ -160,10 +166,10 @@ def project_grid(prefix):
     rows = []
     for i in range(0, len(PROJECTS), 2):
         pair = PROJECTS[i:i + 2]
-        rows.append("\n".join(
-            f'<a href="https://github.com/NhkI0/{p["repo"]}"><img src="./assets/{prefix}{p["slug"]}.svg" width="49%" alt="{p["repo"]}: {e(p["desc"])}" /></a>'
+        rows.append("".join(  # no whitespace between the pair: the gap is the SVGs' own margin
+            f'<a href="https://github.com/NhkI0/{p["repo"]}"><img src="./assets/{prefix}{p["slug"]}.svg" width="50%" alt="{p["repo"]}: {e(p["desc"])}" /></a>'
             for p in pair))
-    return "\n<br/>\n".join(rows)
+    return "<br/>\n".join(rows)
 
 
 def typing(color, bg, font, lines, dark_color=None):
@@ -321,7 +327,7 @@ def boarding():
     # sit 16px apart without any <br/>. One <br/> paragraph is added only before each section header.
     md = f"""<div align="center">
 
-<img src="./assets/banner.svg" width="800" alt="Boarding pass: Dopamine — Ostrava, Vilnius, Santiago, next stop the Netherlands" />
+<img src="./assets/banner.svg" width="100%" alt="Boarding pass: Dopamine — Ostrava, Vilnius, Santiago, next stop the Netherlands" />
 
 <a href="https://github.com/NhkI0">
   {typing(tc, None, "Inter", TYPE_LINES, dark_color=tb)}
@@ -332,27 +338,27 @@ def boarding():
 
 <br/>
 
-<img src="./assets/h-stack.svg" width="800" alt="Cargo — Stack" />
+<img src="./assets/h-stack.svg" width="100%" alt="Cargo — Stack" />
 
 {badges}
 
 <br/>
 
-<img src="./assets/h-projects.svg" width="800" alt="Departures — Projects" />
+<img src="./assets/h-projects.svg" width="100%" alt="Departures — Projects" />
 
 {project_grid("p-")}
 
-<a href="https://ap-dashboard.online/"><img src="./assets/live-archipelago.svg" width="395" alt="Archipelago Web Dashboard — live at ap-dashboard.online" /></a>
+<a href="https://ap-dashboard.online/"><img src="./assets/live-archipelago.svg" width="50%" alt="Archipelago Web Dashboard — live at ap-dashboard.online" /></a>
 
 <br/>
 
-<img src="./assets/h-stats.svg" width="800" alt="Flight log — Stats" />
+<img src="./assets/h-stats.svg" width="100%" alt="Flight log — Stats" />
 
 {stats_block()}
 
 <br/>
 
-<img src="./assets/footer.svg" width="800" alt="Thank you for flying with NhkI0" />
+<img src="./assets/footer.svg" width="100%" alt="Thank you for flying with NhkI0" />
 
 </div>
 """
