@@ -147,7 +147,7 @@ def stack_icons_block(captions=True):
         write(f"stack-{slug}.svg", icon_row_svg(labels, captions=captions))
         parts.append(f"<sub><b>{e(title.upper())}</b></sub><br/>\n"
                      f'<img src="./assets/stack-{slug}.svg" alt="{e(", ".join(labels))}" />')
-    return "\n\n<br/>\n\n".join(parts)
+    return "\n\n".join(parts)
 
 
 def stats_block():
@@ -317,17 +317,15 @@ def boarding():
     bb, bl = P["badge"]
     badges = stack_icons_block()
     tc, tb = P["typing"]
+    # Spacing: on GitHub every blank-line-separated block is a paragraph with a 16px margin, so blocks
+    # sit 16px apart without any <br/>. One <br/> paragraph is added only before each section header.
     md = f"""<div align="center">
 
 <img src="./assets/banner.svg" width="800" alt="Boarding pass: Dopamine — Ostrava, Vilnius, Santiago, next stop the Netherlands" />
 
-<br/><br/>
-
 <a href="https://github.com/NhkI0">
   {typing(tc, None, "Inter", TYPE_LINES, dark_color=tb)}
 </a>
-
-<br/><br/>
 
 [![Website](https://img.shields.io/badge/nguengant.fr-{bb}?style=flat-square&logo=firefoxbrowser&logoColor={bl})](https://nguengant.fr)
 [![GitHub](https://img.shields.io/badge/NhkI0-{bb}?style=flat-square&logo=github&logoColor={bl})](https://github.com/NhkI0)
@@ -336,32 +334,23 @@ def boarding():
 
 <img src="./assets/h-stack.svg" width="800" alt="Cargo — Stack" />
 
-<br/><br/>
-
 {badges}
 
-
-<br/><br/>
+<br/>
 
 <img src="./assets/h-projects.svg" width="800" alt="Departures — Projects" />
 
-<br/><br/>
-
 {project_grid("p-")}
-
-<br/><br/>
 
 <a href="https://ap-dashboard.online/"><img src="./assets/live-archipelago.svg" width="395" alt="Archipelago Web Dashboard — live at ap-dashboard.online" /></a>
 
-<br/><br/>
+<br/>
 
 <img src="./assets/h-stats.svg" width="800" alt="Flight log — Stats" />
 
-<br/><br/>
-
 {stats_block()}
 
-<br/><br/>
+<br/>
 
 <img src="./assets/footer.svg" width="800" alt="Thank you for flying with NhkI0" />
 
