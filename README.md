@@ -31,14 +31,9 @@
 
 <a href="https://ap-dashboard.online/"><img src="./assets/live-archipelago.svg" width="50%" alt="Archipelago Web Dashboard — live at ap-dashboard.online" /></a>
 
-<br/>
-
 <img src="./assets/h-stats.svg" width="100%" alt="Flight log — Stats" />
 
 <img width="50%" src="./assets/stats/stats.svg" alt="GitHub stats" /><img width="50%" src="./assets/stats/languages.svg" alt="Top languages by code" />
-
-<br/>
-
 <img src="./assets/footer.svg" width="100%" alt="Thank you for flying with NhkI0" />
 
 </div>
